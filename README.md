@@ -121,6 +121,7 @@ I use GitHub to document my learning journey, build projects, experiment with ne
 
 I'm always interested in connecting with fellow developers, students, and technology enthusiasts.
 
+- 💻 GitHub: https://github.com/Shree-ya06 
 - 📧 Email: shreeyapoojary3@gmail.com
 
 ---
