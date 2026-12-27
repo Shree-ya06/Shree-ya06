@@ -33,6 +33,7 @@ I’m passionate about building practical, user-friendly software solutions and 
 - Spring Boot
 - PHP
 - REST APIs
+- Node.js
 
 🗄️ Database
 
@@ -121,7 +122,8 @@ I use GitHub to document my learning journey, build projects, experiment with ne
 
 I'm always interested in connecting with fellow developers, students, and technology enthusiasts.
 
-- 💻 GitHub: https://github.com/Shree-ya06 
+- 💻 GitHub: https://github.com/Shree-ya06
+-    Linkedin: linkedin.com/in/shreeyapoojary
 - 📧 Email: shreeyapoojary3@gmail.com
 
 ---
