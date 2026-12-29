@@ -1,48 +1,52 @@
-#👋 Hi, I'm Shreeya
+# 👋 Hi, I'm Shreya!
 
 🎓 MCA Student | Full-Stack Developer | Software Project Enthusiast
 
-I’m passionate about building practical, user-friendly software solutions and learning modern technologies through real-world projects.
+I'm pursuing my Master of Computer Applications (MCA) at **St. Agnes College, Mangaluru**, specializing in Full Stack Web Development and Computer Networks.
 
-- 🔭 Currently working on Full-Stack & Software Development Projects
-- 🌱 Currently learning Advanced Web Development, Backend Development & Databases
-- 💻 Interested in Java, PHP, Web Development & Software Engineering
-- 🚀 Focused on building practical and professional projects
-- 📚 Always learning and improving my development skills
+I'm passionate about building practical, user-friendly software solutions and learning through real-world projects.
+
+- 🔭 Currently working on full-stack and software development projects.
+- 💻 Interested in Java, PHP, web development and software engineering.
+- 🚀 Focused on building practical and professional applications.
+- 📚 Always improving my programming and problem-solving skills.
 
 ---
 
-🛠️ Tech Stack
+## 🎓 Education
 
-💻 Programming & Development
+- **MCA** – St. Agnes College, Mangaluru
+- **BCA** – Canara College, Mangaluru | **CGPA: 9.13**
 
+---
+
+## 🛠️ Tech Stack
+
+### 💻 Programming Languages
 - Java
+- Python
 - PHP
 - JavaScript
+
+### 🎨 Frontend
 - HTML5
 - CSS3
-
-🎨 Frontend
-
 - Bootstrap
+- React
 - Responsive Web Design
-- Modern UI Development
 
-⚙️ Backend
-
-- Spring Boot
+### ⚙️ Backend
+- Node.js
 - PHP
 - REST APIs
-- Node.js
 
-🗄️ Database
-
+### 🗄️ Database
 - MySQL
-- Database Design
+- MongoDB
 - SQL
+- Database Design
 
-🔧 Tools
-
+### 🔧 Tools
 - Git
 - GitHub
 - XAMPP
@@ -50,81 +54,64 @@ I’m passionate about building practical, user-friendly software solutions and 
 
 ---
 
-🚀 Featured Projects
+## 🚀 Featured Projects
 
-📊 ProjectPulse
+### 📊 CampusPulse – Smart College Grievance & Complaint Intelligence System
 
-Smart Project Management & Monitoring System
+A college-focused software application designed to manage student grievances, track complaints and support structured complaint resolution.
 
-A professional software solution designed to help manage projects, monitor progress, organize tasks, and improve project visibility.
+**Technologies:** Java • MySQL • HTML • CSS • JavaScript • Bootstrap
 
-Technologies:
-Java • Spring Boot • MySQL • HTML • CSS • JavaScript • Bootstrap
-
----
-
-🎓 Smart Student Complaint Grouping System
-
-A smart student complaint management system designed to organize, categorize, and manage student complaints efficiently.
-
-Technologies:
-Java • Spring Boot • MySQL • HTML • CSS • JavaScript • Bootstrap
-
-Key Focus:
-Complaint management • Categorization • Database management • User-friendly interface
+**Key Focus:** Complaint management • Complaint grouping • Tracking • Database management
 
 ---
 
-🍽️ CaterFlow — Smart Catering Management System
+### 🍽️ Swadista – Catering Management System
 
-A full-stack catering management system designed to simplify catering operations, menu management, customer management, and event-related activities.
+A web-based catering management system designed to simplify catering bookings and manage catering-related operations.
 
-Technologies:
-PHP • MySQL • HTML • CSS • JavaScript • Bootstrap
+**Technologies:** PHP • MySQL • HTML • CSS • JavaScript • Bootstrap
 
-Key Focus:
-Catering management • Menu management • Event management • Customer management • Responsive UI
+**Key Focus:** Catering bookings • Menu management • Customer management • Responsive UI
 
 ---
 
-📚 Currently Learning
+## 📚 Currently Learning & Improving
 
-- 🔹 Full-Stack Web Development
+- 🔹 Advanced Full-Stack Development
 - 🔹 Backend Development
-- 🔹 Spring Boot
-- 🔹 PHP & MySQL
 - 🔹 REST API Development
 - 🔹 Database Management
-- 🔹 Software Engineering
-- 🔹 Git & GitHub
+- 🔹 Software Engineering Practices
+- 🔹 Problem-Solving and Data Structures
 
 ---
 
-🎯 My Goals
+## 🎯 My Goals
 
-- 🚀 Build professional real-world applications
-- 💡 Create innovative software solutions
-- 📖 Continuously improve my technical skills
-- 🤝 Contribute to open-source projects
-- 💼 Prepare for a successful career in software development
-
----
-
-📈 GitHub Journey
-
-I use GitHub to document my learning journey, build projects, experiment with new technologies, and continuously improve my development skills.
-
-«Learn → Build → Improve → Share»
+- 🚀 Build professional real-world applications.
+- 💡 Create useful software solutions.
+- 📖 Continuously improve my technical skills.
+- 🤝 Contribute to open-source projects.
+- 💼 Gain practical industry experience through software development internships.
 
 ---
 
-🤝 Let's Connect
+## 📈 GitHub Journey
 
-I'm always interested in connecting with fellow developers, students, and technology enthusiasts.
+I use GitHub to showcase my projects, document my development journey, experiment with technologies and continuously improve my skills.
 
-- 💻 GitHub: https://github.com/Shree-ya06
--    Linkedin: linkedin.com/in/shreeyapoojary
-- 📧 Email: shreeyapoojary3@gmail.com
+**Learn → Build → Improve → Share**
+
+---
+
+## 🤝 Let's Connect
+
+I'm always interested in connecting with fellow developers, students and technology enthusiasts.
+
+- 💻 **GitHub:** [Shree-ya06](https://github.com/Shree-ya06)
+- 🔗 **LinkedIn:** [Shreya Poojary](https://www.linkedin.com/in/shreeyapoojary/)
+- 📧 **Email:** [shreeyapoojary3@gmail.com](mailto:shreeyapoojary3@gmail.com)
 
 ---
 
