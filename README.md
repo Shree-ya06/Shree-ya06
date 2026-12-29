@@ -64,6 +64,8 @@ A college-focused software application designed to manage student grievances, tr
 
 **Key Focus:** Complaint management • Complaint grouping • Tracking • Database management
 
+[View Project on GitHub](https://github.com/Shree-ya06/CampusPulse)
+
 ---
 
 ### 🍽️ Swadista – Catering Management System
@@ -73,6 +75,8 @@ A web-based catering management system designed to simplify catering bookings an
 **Technologies:** PHP • MySQL • HTML • CSS • JavaScript • Bootstrap
 
 **Key Focus:** Catering bookings • Menu management • Customer management • Responsive UI
+
+[View Project on GitHub](https://github.com/Shree-ya06/swadist)
 
 ---
 
