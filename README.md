@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Shreya!
+# 👋 Hi, I'm Shreeya!
 
 🎓 MCA Student | Full-Stack Developer | Software Project Enthusiast
 
@@ -110,7 +110,7 @@ I use GitHub to showcase my projects, document my development journey, experimen
 I'm always interested in connecting with fellow developers, students and technology enthusiasts.
 
 - 💻 **GitHub:** [Shree-ya06](https://github.com/Shree-ya06)
-- 🔗 **LinkedIn:** [Shreya Poojary](https://www.linkedin.com/in/shreeyapoojary/)
+- 🔗 **LinkedIn:** [Shreeya Poojary](https://www.linkedin.com/in/shreeyapoojary/)
 - 📧 **Email:** [shreeyapoojary3@gmail.com](mailto:shreeyapoojary3@gmail.com)
 
 ---
