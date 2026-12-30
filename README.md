@@ -116,6 +116,7 @@ I'm always interested in connecting with fellow developers, students and technol
 - 💻 **GitHub:** [Shree-ya06](https://github.com/Shree-ya06)
 - 🔗 **LinkedIn:** [Shreeya Poojary](https://www.linkedin.com/in/shreeyapoojary/)
 - 📧 **Email:** [shreeyapoojary3@gmail.com](mailto:shreeyapoojary3@gmail.com)
+- 🌐 **Live Portfolio:** [shree-ya06.github.io](https://shree-ya06.github.io)
 
 ---
 
