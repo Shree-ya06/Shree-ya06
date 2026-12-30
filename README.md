@@ -113,10 +113,11 @@ I use GitHub to showcase my projects, document my development journey, experimen
 
 I'm always interested in connecting with fellow developers, students and technology enthusiasts.
 
+- 🌐 **Live Portfolio:** [shree-ya06.github.io](https://shree-ya06.github.io)
 - 💻 **GitHub:** [Shree-ya06](https://github.com/Shree-ya06)
+- 🧩 **LeetCode:** [Shreeya06](https://leetcode.com/u/Shreeya06)
 - 🔗 **LinkedIn:** [Shreeya Poojary](https://www.linkedin.com/in/shreeyapoojary/)
 - 📧 **Email:** [shreeyapoojary3@gmail.com](mailto:shreeyapoojary3@gmail.com)
-- 🌐 **Live Portfolio:** [shree-ya06.github.io](https://shree-ya06.github.io/Shree-ya06/)
 
 ---
 
